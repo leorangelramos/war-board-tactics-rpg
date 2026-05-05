@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <title>Warboard Tactics RPG</title>
+    <meta name="description" content="Play Warboard Tactics, a free turn-based tactical strategy RPG. Command troops and use pathfinding algorithms directly in your browser.">
+    <meta name="keywords" content="rpg, tactical, strategy, javascript game, vanilla js, html5 game, grid based, glassmorphism, pwa, warboard, pathfinding">
+    <meta name="author" content="Leonardo Rangel Ramos">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="Portuguese">
+    <meta name="theme-color" content="#0f2027">
+    
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Warboard">
+    
+    <!-- FAVICON E ICONES -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/icon-192x192.png">
+    <link rel="manifest" href="/manifest.json">
+
+    <link rel="canonical" href="https://war-board-tactics-rpg.netlify.app/">
+    <link rel="alternate" hreflang="pt-br" href="https://war-board-tactics-rpg.netlify.app/">
+    <link rel="alternate" hreflang="x-default" href="https://war-board-tactics-rpg.netlify.app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://war-board-tactics-rpg.netlify.app/">
+    <meta property="og:title" content="Warboard Tactics | Tactical Strategy RPG">
+    <meta property="og:description" content="Command troops and advance turns in this highly optimized Vanilla JS tactical browser RPG.">
+    <meta property="og:image" content="https://war-board-tactics-rpg.netlify.app/icon-512x512.png">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Warboard Tactics | Strategy RPG">
+    <meta name="twitter:description" content="Command troops and advance turns in this highly optimized Vanilla JS tactical browser RPG.">
+    <meta name="twitter:image" content="https://war-board-tactics-rpg.netlify.app/icon-512x512.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "Warboard Tactics",
+      "url": "https://war-board-tactics-rpg.netlify.app/",
+      "description": "A turn-based tactical strategy RPG executed directly in the browser via Vanilla JavaScript.",
+      "genre": "Strategy RPG",
+      "playMode": "SinglePlayer",
+      "applicationCategory": "Game",
+      "operatingSystem": "Web Browser",
+      "author": {
+        "@type": "Person",
+        "name": "Leonardo Rangel Ramos",
+        "url": "https://war-board-tactics-rpg.netlify.app/"
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);">
+        Warboard Tactics: Vanilla JS Strategy RPG
+    </h1>
+
+    <div id="game-wrapper">
+        <main>
+            <div id="campo-de-batalha" class="glass-panel" role="grid" aria-label="Grid de combate tático"></div>
+        </main>
+
+        <footer id="bottom-bar" class="glass-panel">
+            <div id="info-turno" class="glass-panel" aria-live="polite">Turno Aliado</div>
+            
+            <div id="info-estatisticas" aria-live="assertive">
+                <span class="placeholder-telemetria">Aguardando telemetria da unidade...</span>
+            </div>
+
+            <div class="controles-direita">
+                <button id="btn-pwa-install" aria-label="Instalar Aplicativo">
+                    ⬇ Instalar App
+                </button>
+                <button id="btn-finalizar-turno" aria-label="Finalizar o turno atual">Finalizar Turno</button>
+            </div>
+        </footer>
+
+        <div id="area-notificacao" aria-live="polite"></div>
+
+        <div id="tela-fim-de-jogo" role="dialog" aria-modal="true">
+            <div class="modal-conteudo glass-panel">
+                <h2 id="mensagem-fim-de-jogo"></h2>
+                <p>A simulação tática foi concluída.</p>
+                <button id="btn-reiniciar">Nova Simulação</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

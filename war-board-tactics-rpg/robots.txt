@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /style.css
+Allow: /script.js
+Allow: /sw.js
+
+# Block specific unwanted query tracking that creates duplicate content
+Disallow: /*?PHPSESSID=
+Disallow: /*?utm_
+
+Sitemap: https://war-board-tactics-rpg.netlify.app/sitemap.xml
